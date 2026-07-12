@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#EEF2EA;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+}
+
+.scoreboard{
+
+    width:700px;
+    background:#1B2550;
+
+    border-radius:15px;
+
+    padding:40px 50px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.team{
+    text-align:center;
+}
+
+.team h2{
+
+    color:white;
+    font-size:42px;
+
+    margin-bottom:20px;
+}
+
+.score{
+
+    width:160px;
+    height:120px;
+
+    background:#080001;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:5px;
+
+    margin-bottom:20px;
+}
+
+.score span{
+
+    color:#F94F6D;
+    font-size:90px;
+    font-family:'Cursed Timer ULiL', monospace;
+}
+
+.buttons{
+
+    display:flex;
+    gap:10px;
+    justify-content:center;
+}
+
+button{
+
+    width:45px;
+    height:45px;
+
+    background:transparent;
+
+    border:2px solid #9AABD8;
+
+    color:#9AABD8;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-family:'Cursed Timer ULiL', monospace;
+}
+
+button:hover{
+
+    background:#9AABD8;
+    color:#1B2550;
+}
