@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started yeah!!
 Install the dependencies and run the project
 ```
 npm install
